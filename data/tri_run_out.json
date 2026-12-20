@@ -1,0 +1,28 @@
+{
+  "closure_size": 6,
+  "six_in_closure": true,
+  "closure_eq_six": true,
+  "six_pairwise_distinct": true,
+  "total_maps": 27,
+  "maps_equal_to_six": 6,
+  "D_TRI_1_QPQ_eq_P2": true,
+  "PQ_ne_QP": true,
+  "words_le6": 127,
+  "distinct_functions_le6": 6,
+  "max_fiber": 22,
+  "tau_proj_fibers": {
+    "τ": 2,
+    "0": 2,
+    "π": 2
+  },
+  "p3_eq_nil": true,
+  "p3_ne_nil_as_words": true,
+  "D_TRI_3_envT_table": true,
+  "envT_power_interpretation": true,
+  "env_dependent_example": true,
+  "death_clauses": {
+    "D-TRI-1 (QPQ=P²)": "未触发",
+    "D-TRI-2 (六操作可区分)": "未触发",
+    "D-TRI-3 (envT 幂次解释)": "未触发"
+  }
+}
