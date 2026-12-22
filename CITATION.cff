@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: >-
+  Formalization of the Genesis dialogue as the symmetric group S3: fourteen main theorems, pure core Lean 4.36, zero sorry.
+authors:
+  - alias: Boldmadman
+title: Creation — an S3 formalization of the Genesis dialogue
+version: 1.0.0
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/Boldmadman/Creation"

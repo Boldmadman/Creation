@@ -115,3 +115,6 @@ MIT
 
 ---
 
+
+
+License: MIT. To cite, see CITATION.cff (the "Cite this repository" button).
